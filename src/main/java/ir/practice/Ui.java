@@ -1,4 +1,4 @@
-package ir.maktabsharif.springboot;
+package ir.practice;
 
 
 import java.util.Scanner;
